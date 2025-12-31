@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body {
+    background-color: F1F5F9;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    position: absolute;
+    width: 100%;
+}
+
+.navbar {
+    background-color: #0F172A;
+    padding-right: 40px;
+    padding-left: 60px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.navdiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 40px;
+    font-weight: bold;
+    color:  #E0F2FE;
+    
+}
+.logo a:hover {
+    color: rgb(14, 168, 179);
+}
+li {
+    list-style: none;
+    display: inline-block;
+}
+
+li a {
+    font-size: 20px;
+    margin: 20px;
+    font-weight: 700;
+    transition: .4s;
+    color:  #E0F2FE;
+}
+
+li a:hover {
+     color: rgb(14, 168, 179);
+    text-decoration: underline;
+    
+}
+h1{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 35px;
+    text-decoration: underline;
+    color: #0F172A;
+}
+.in-1{
+    align-items: center;
+    text-align: left;
+    margin-left: 570px;
+    margin-top: 15px;
+    color: #0F172A;
+}
+.h3{
+    margin: 0px 1px 0px 0px;
+    font-size: 17px;
+}
+.name{
+    width: 400px;
+height: 30px;
+margin: 10px 0px 0px 0px;
+border-radius: 10px ;
+padding: 3px 7px 3px 7px;
+font-size: 1em;
+color: #0F172A;
+border: none;
+outline: none;
+box-shadow: #0f525f 1px 2px 8px 1px;
+}
+.in-2{
+    align-items: center;
+    text-align: left;
+    margin-left: 570px;
+    margin-top: 20px;
+    color: #0F172A;
+}
+.email{
+    width: 400px;
+    padding: 3px 7px 3px 7px;
+height: 30px;
+margin: 10px 0px 0px 0px;
+border-radius: 10px ;
+border: none;
+outline: none;
+font-size: 1em;
+box-shadow: #0f525f 1px 2px 8px 1px;
+}
+.in-3{
+    align-items: center;
+    text-align: left;
+    margin-left: 570px;
+    margin-top: 20px;
+    color: #0F172A;
+}
+.message{
+    width: 400px;
+height: 130px;
+padding: 8px 10px 8px 10px;
+font-size: 1.3em;
+border-radius: 10px ;
+margin: 10px 0px 0px 0px;
+border: none;
+outline: none;
+box-shadow: #0f525f 1px 2px 8px 1px;
+}
+.in-4{
+    align-items: center;
+    text-align: left;
+    margin-left: 570px;
+    margin-top: 20px;
+    color: #0F172A;
+}
+.submit{
+    width: 100px;
+height: 50px;
+border-radius: 10px ;
+border: none;
+margin-left: 730px;
+margin-top: 40px;
+background-color:  rgb(14, 168, 179);
+}
+.submit:hover{
+    background-color: #12697a;
+    color: white;
+    transition: .5s;
+}
